@@ -1,6 +1,6 @@
 <div align="center">
 
-# CF-Server-Monitor
+# CF-Server-Monitor1
 
 基于 Cloudflare Workers、D1 和 Durable Objects 的轻量级多服务器监控面板。
 
